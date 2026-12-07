@@ -1,7 +1,7 @@
 {
-  "tag": "lts-20261123-e9ddd501",
+  "tag": "lts-20261207-9f521bdb",
   "url": "https://github.com/amzxyz/RIME-LMDG/releases/download/LTS/wanxiang-lts-zh-hans.gram",
-  "sha256": "e9ddd501b7d536bc5ea1346f8f900ae49a719a05be349e0a17cb27e717143ca5",
-  "size": 390786092,
-  "date": "2026-11-23"
+  "sha256": "9f521bdb673cd6b75d48c720955b4fdccc0dcdf746bde605b810026e54448a2f",
+  "size": 382124076,
+  "date": "2026-12-07"
 }
